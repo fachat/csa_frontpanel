@@ -1,0 +1,7 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+H1,MountingHole,MountingHole_3.2mm_M3,104.9,-44.0,0.0,top
+H2,MountingHole,MountingHole_3.2mm_M3,104.9,-134.0,0.0,top
+H3,MountingHole,MountingHole_3.2mm_M3,137.0,-44.0,0.0,top
+H4,MountingHole,MountingHole_3.2mm_M3,137.0,-134.0,0.0,top
+J2,Conn_02x25_Odd_Even,IDC-Header_2x25_P2.54mm_Vertical,134.239,-87.757,180.0,top
+P1,CSABUS,DIN41612_C_2x32_Female_Vertical_THT,114.4524,-88.9,180.0,top

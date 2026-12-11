@@ -2943,6 +2943,16 @@
 		)
 		(uuid "14875414-ca6b-47e6-baae-885ca5d21fcf")
 	)
+	(text "CSA-FRONTPANEL-1.0A-20261211"
+		(exclude_from_sim no)
+		(at 229.87 184.15 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+		)
+		(uuid "3d5c391c-98f9-49fe-a2ca-7fc1a6ee51cf")
+	)
 	(junction
 		(at 123.19 78.74)
 		(diameter 0)
@@ -7218,6 +7228,17 @@
 		)
 		(property "Description" ""
 			(at 104.14 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5173369"
+			(at 104.14 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

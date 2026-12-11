@@ -3988,6 +3988,16 @@
 		)
 		(uuid "35c41fde-239d-4f17-bfae-025be498e527")
 	)
+	(text "CSA-FRONTPANEL-1.0A-20261211"
+		(exclude_from_sim no)
+		(at 241.935 185.42 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+		)
+		(uuid "49a9a7c6-247a-45e9-9e53-54067c16e599")
+	)
 	(text "INC is only effective\nin first phase (S0)"
 		(exclude_from_sim no)
 		(at 37.465 146.685 0)
@@ -3998,6 +4008,17 @@
 			(justify left)
 		)
 		(uuid "6f4e76e6-ce00-4c5a-a001-49112cd5da6d")
+	)
+	(text "CSA-FRONTPANEL-1.0A"
+		(exclude_from_sim no)
+		(at 197.485 176.53 0)
+		(effects
+			(font
+				(size 3.81 3.2385)
+			)
+			(justify left bottom)
+		)
+		(uuid "f9487ba4-12b9-429c-93db-0ed2be630722")
 	)
 	(junction
 		(at 62.865 88.9)

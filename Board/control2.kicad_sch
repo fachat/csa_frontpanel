@@ -5401,6 +5401,27 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "CSA-FRONTPANEL-1.0A"
+		(exclude_from_sim no)
+		(at 199.39 176.53 0)
+		(effects
+			(font
+				(size 3.81 3.2385)
+			)
+			(justify left bottom)
+		)
+		(uuid "a9bbf2ff-f9b3-4ab3-b751-b424c6439290")
+	)
+	(text "CSA-FRONTPANEL-1.0A-20261211"
+		(exclude_from_sim no)
+		(at 241.3 184.15 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+		)
+		(uuid "be5b094c-8c35-4518-a6ea-70a6d259f2d2")
+	)
 	(junction
 		(at 105.41 41.275)
 		(diameter 0)

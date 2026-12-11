@@ -954,6 +954,16 @@
 		)
 		(uuid "b1314a63-6a75-4401-8c47-73a93a99ecf1")
 	)
+	(text "CSA-FRONTPANEL-1.0A-20261211"
+		(exclude_from_sim no)
+		(at 238.125 184.785 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+		)
+		(uuid "f886de82-a5b3-4c22-af3b-1425efb2036f")
+	)
 	(junction
 		(at 160.655 149.86)
 		(diameter 0)

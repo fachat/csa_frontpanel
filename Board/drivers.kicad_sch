@@ -933,6 +933,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "CSA-FRONTPANEL-1.0A-20261211"
+		(exclude_from_sim no)
+		(at 239.395 184.785 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+		)
+		(uuid "650f34e0-c8dd-4918-9c95-91896388c558")
+	)
 	(text "CSA-FRONTPANEL-1.0A"
 		(exclude_from_sim no)
 		(at 188.595 175.895 0)
@@ -2554,7 +2564,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22371297"
+		(property "LCSC" "C2297"
 			(at 234.95 125.095 90)
 			(hide yes)
 			(show_name no)
@@ -2750,7 +2760,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22371297"
+		(property "LCSC" "C2297"
 			(at 229.235 125.095 90)
 			(hide yes)
 			(show_name no)
@@ -2865,7 +2875,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22371297"
+		(property "LCSC" "C2297"
 			(at 240.665 125.095 90)
 			(hide yes)
 			(show_name no)
@@ -3487,7 +3497,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22371297"
+		(property "LCSC" "C2297"
 			(at 247.015 125.095 90)
 			(hide yes)
 			(show_name no)
@@ -3683,7 +3693,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22371297"
+		(property "LCSC" "C2297"
 			(at 259.08 125.095 90)
 			(hide yes)
 			(show_name no)
@@ -3879,7 +3889,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22371297"
+		(property "LCSC" "C2297"
 			(at 222.885 125.095 90)
 			(hide yes)
 			(show_name no)
@@ -3994,7 +4004,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22371297"
+		(property "LCSC" "C2297"
 			(at 253.365 125.095 90)
 			(hide yes)
 			(show_name no)
@@ -4190,7 +4200,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22371297"
+		(property "LCSC" "C2297"
 			(at 264.795 125.095 90)
 			(hide yes)
 			(show_name no)

@@ -229,6 +229,16 @@
 		)
 		(uuid "0fb2c558-d52c-42c0-ac37-63ea72b00120")
 	)
+	(text "CSA-FRONTPANEL-1.0A-20261211"
+		(exclude_from_sim no)
+		(at 237.49 184.785 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+		)
+		(uuid "176be889-fdb3-4782-8d3b-3aae6a86c7c6")
+	)
 	(text "DCLK"
 		(exclude_from_sim no)
 		(at 240.03 88.265 0)

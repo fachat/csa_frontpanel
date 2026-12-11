@@ -1835,6 +1835,16 @@
 		)
 		(uuid "5c66ac38-374f-4984-8f27-6dec2200940d")
 	)
+	(text "CSA-FRONTPANEL-1.0A-20261211"
+		(exclude_from_sim no)
+		(at 239.395 185.42 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+		)
+		(uuid "6cdeb9cb-0a52-4509-8efb-fe23271355ed")
+	)
 	(junction
 		(at 250.19 57.15)
 		(diameter 0)
@@ -5660,7 +5670,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C904083"
+		(property "LCSC" "C141336"
 			(at 222.885 124.46 0)
 			(hide yes)
 			(show_name no)

@@ -1841,6 +1841,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "CSA-FRONTPANEL-1.0A"
+		(exclude_from_sim no)
+		(at 203.835 175.26 0)
+		(effects
+			(font
+				(size 3.81 3.2385)
+			)
+			(justify left bottom)
+		)
+		(uuid "016ab7d9-287c-4dc5-846c-36b9934882f1")
+	)
 	(text "Use /MEMSEL\nor /IOSEL"
 		(exclude_from_sim no)
 		(at 41.91 57.15 0)
@@ -1860,6 +1871,16 @@
 			)
 		)
 		(uuid "157e9dc7-ffc9-4951-b892-cdf36bb0eba7")
+	)
+	(text "CSA-FRONTPANEL-1.0A-20261211"
+		(exclude_from_sim no)
+		(at 236.22 184.785 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+		)
+		(uuid "5cf90ce8-b0ba-46d4-b853-5a351efcba64")
 	)
 	(text "A19"
 		(exclude_from_sim no)
@@ -2226,16 +2247,6 @@
 			(type default)
 		)
 		(uuid "1642b2e9-440d-425e-b01a-26b2145ceb1a")
-	)
-	(wire
-		(pts
-			(xy 61.595 39.37) (xy 53.975 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "167be958-0b58-4e36-905d-e2683e0d87b9")
 	)
 	(wire
 		(pts
@@ -2616,6 +2627,16 @@
 			(type default)
 		)
 		(uuid "391e6378-bde0-440c-b892-d9e0d76f1c6a")
+	)
+	(wire
+		(pts
+			(xy 61.595 44.45) (xy 57.785 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b0d9878-d0f7-4cc0-aa64-ceb861e24031")
 	)
 	(wire
 		(pts
@@ -3149,6 +3170,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.975 39.37) (xy 57.785 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4e1a773-223e-4df5-93e0-7ca6ed3fba8f")
+	)
+	(wire
+		(pts
 			(xy 82.55 76.2) (xy 110.49 76.2)
 		)
 		(stroke
@@ -3426,6 +3457,16 @@
 			(type default)
 		)
 		(uuid "da0ae8fe-41e9-4b0d-969f-f14d20c1e615")
+	)
+	(wire
+		(pts
+			(xy 57.785 44.45) (xy 57.785 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db51315e-9f0a-4ad5-b0c8-02c568da8f3d")
 	)
 	(wire
 		(pts
@@ -4915,7 +4956,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 228.6 127 0)
 			(hide yes)
 			(show_name no)
@@ -5111,7 +5152,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 180.34 127 0)
 			(hide yes)
 			(show_name no)
@@ -5215,7 +5256,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 222.25 127 0)
 			(hide yes)
 			(show_name no)
@@ -5750,7 +5791,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 148.59 127 0)
 			(hide yes)
 			(show_name no)
@@ -5932,7 +5973,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 201.93 127 0)
 			(hide yes)
 			(show_name no)
@@ -7286,7 +7327,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 208.915 127 0)
 			(hide yes)
 			(show_name no)
@@ -7796,7 +7837,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 172.72 127 0)
 			(hide yes)
 			(show_name no)
@@ -8071,7 +8112,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 215.9 127 0)
 			(hide yes)
 			(show_name no)
@@ -8840,7 +8881,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 165.735 127 0)
 			(hide yes)
 			(show_name no)
@@ -10695,7 +10736,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 187.96 127 0)
 			(hide yes)
 			(show_name no)
@@ -10799,7 +10840,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 194.945 127 0)
 			(hide yes)
 			(show_name no)

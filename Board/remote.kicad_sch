@@ -1076,6 +1076,16 @@
 		)
 		(uuid "271f10ad-527e-48a7-8bd3-7389f2860a9c")
 	)
+	(text "CSA-FRONTPANEL-1.0A-20261211"
+		(exclude_from_sim no)
+		(at 234.315 184.785 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+		)
+		(uuid "425f241a-66eb-4144-a65a-7777c2175a8d")
+	)
 	(text "CSA-FRONTPANEL-1.0A"
 		(exclude_from_sim no)
 		(at 193.675 175.895 0)
@@ -1976,6 +1986,17 @@
 		)
 		(property "Description" "Generic connector, double row, 02x12, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 154.94 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C9137"
+			(at 156.21 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
